@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Compre chaves de jogos para a Steam com os melhores preços. Ativação instantânea e segura.">
+    <meta name="keywords" content="jogos, chaves de jogos, Steam, PC, games, keys">
+    <title>Sua Loja de Chaves de Jogos para Steam</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="imagens/logo.png" alt="Logo da Loja">
+                    <h1>NomeDaSuaLoja</h1>
+                </a>
+            </div>
+            <div class="search-bar">
+                <input type="search" placeholder="Buscar jogos...">
+                <button type="submit">Buscar</button>
+            </div>
+            <nav class="user-nav">
+                <ul>
+                    <li><a href="login.html">Entrar</a></li>
+                    <li><a href="carrinho.html">Carrinho (0)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="promocoes.html">Promoções</a></li>
+                <li><a href="lancamentos.html">Próximos Lançamentos</a></li>
+                <li><a href="acao.html">Ação</a></li>
+                <li><a href="aventura.html">Aventura</a></li>
+                <li><a href="rpg.html">RPG</a></li>
+                <li><a href="estrategia.html">Estratégia</a></li>
+                <li><a href="todos.html">Ver Todos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Oferta Imperdível!</h2>
+                <p>Até 75% de desconto em títulos selecionados. Aproveite!</p>
+                <a href="promocoes.html" class="btn-destaque">Ver Ofertas</a>
+            </div>
+        </section>
+
+        <section class="featured-games">
+            <div class="container">
+                <h2>Jogos em Destaque</h2>
+                <div class="game-grid">
+                    <article class="game-card">
+                        <a href="detalhes-jogo.html">
+                            <img src="imagens/jogo1.jpg" alt="Capa do Jogo 1">
+                            <h3>Nome do Jogo 1</h3>
+                            <p class="price">R$ 49,99</p>
+                        </a>
+                        <button class="add-to-cart">Adicionar ao Carrinho</button>
+                    </article>
+                    <article class="game-card">
+                        <a href="detalhes-jogo.html">
+                            <img src="imagens/jogo2.jpg" alt="Capa do Jogo 2">
+                            <h3>Nome do Jogo 2</h3>
+                            <p class="price">R$ 89,90</p>
+                        </a>
+                        <button class="add-to-cart">Adicionar ao Carrinho</button>
+                    </article>
+                    <article class="game-card">
+                        <a href="detalhes-jogo.html">
+                            <img src="imagens/jogo3.jpg" alt="Capa do Jogo 3">
+                            <h3>Nome do Jogo 3</h3>
+                            <p class="price">R$ 129,99</p>
+                        </a>
+                        <button class="add-to-cart">Adicionar ao Carrinho</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="latest-offers">
+            <div class="container">
+                <h2>Últimas Ofertas</h2>
+                 <div class="game-grid">
+                    <article class="game-card">
+                        <a href="detalhes-jogo.html">
+                            <img src="imagens/jogo-oferta1.jpg" alt="Capa do Jogo em Oferta 1">
+                            <h3>Nome do Jogo em Oferta 1</h3>
+                            <div class="prices">
+                                <p class="old-price">R$ 99,99</p>
+                                <p class="price">R$ 24,99</p>
+                            </div>
+                        </a>
+                        <button class="add-to-cart">Adicionar ao Carrinho</button>
+                    </article>
+                    </div>
+            </div>
+        </section>
+
+        <div class="container content-with-sidebar">
+            <aside class="filters">
+                <h3>Filtros</h3>
+                <div class="filter-group">
+                    <h4>Gênero</h4>
+                    <ul>
+                        <li><input type="checkbox" id="acao"> <label for="acao">Ação</label></li>
+                        <li><input type="checkbox" id="aventura"> <label for="aventura">Aventura</label></li>
+                        <li><input type="checkbox" id="rpg"> <label for="rpg">RPG</label></li>
+                    </ul>
+                </div>
+                <div class="filter-group">
+                    <h4>Faixa de Preço</h4>
+                    <input type="range" min="0" max="300" step="10">
+                    <p>Até R$ <span id="price-value">300</span></p>
+                </div>
+                 <button>Aplicar Filtros</button>
+            </aside>
+
+            <section class="all-games">
+                <h2>Todos os Jogos</h2>
+                <div class="game-grid">
+                   </div>
+                <div class="pagination">
+                    <a href="#">&laquo;</a>
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">&raquo;</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h3>Sobre Nós</h3>
+                    <p>Sua fonte confiável para chaves de jogos Steam. Oferecemos os melhores preços e entrega imediata.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Links Úteis</h3>
+                    <ul>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="termos.html">Termos de Serviço</a></li>
+                        <li><a href="privacidade.html">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contato</h3>
+                    <p>Email: caued88@gmail.com</p>
+                    <p>Siga-nos nas redes sociais!</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Hércules Gamming. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
